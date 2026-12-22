@@ -1,0 +1,106 @@
+[
+  {
+    "id": "faq-01",
+    "category": "General",
+    "question": "What are the college working hours?",
+    "keywords": ["hours", "timings", "open", "close", "schedule", "time", "working"],
+    "answer": "[SAMPLE DATA] The campus is open Monday to Saturday from 9:00 AM to 4:30 PM. Please replace this with your college's official timings.",
+    "language": "en"
+  },
+  {
+    "id": "faq-02",
+    "category": "Admissions",
+    "question": "How can I apply for admission?",
+    "keywords": ["admission", "apply", "join", "enroll", "registration", "application"],
+    "answer": "[SAMPLE DATA] You can apply online through the official college admission portal or visit the Admissions Office with your mark sheets and ID proof. Replace with your college's official process.",
+    "language": "en"
+  },
+  {
+    "id": "faq-03",
+    "category": "Admissions",
+    "question": "What documents are required for admission?",
+    "keywords": ["documents", "certificates", "proof", "required", "marksheet", "tc"],
+    "answer": "[SAMPLE DATA] Typically required documents include 10th and 12th mark sheets, Transfer Certificate (TC), ID proof, passport-size photos, and category certificates if applicable. Verify with your college office.",
+    "language": "en"
+  },
+  {
+    "id": "faq-04",
+    "category": "Fees & Scholarships",
+    "question": "How do I pay my college fees?",
+    "keywords": ["fees", "pay", "payment", "tuition", "online", "challan", "due"],
+    "answer": "[SAMPLE DATA] Fees can be paid through the student portal or at the Accounts Office counter before the announced deadline. Replace with your college's official payment steps.",
+    "language": "en"
+  },
+  {
+    "id": "faq-05",
+    "category": "Fees & Scholarships",
+    "question": "Are scholarships available for students?",
+    "keywords": ["scholarship", "financial aid", "waiver", "merit", "concession", "grant"],
+    "answer": "[SAMPLE DATA] Yes, merit-based and government scholarships are generally available for eligible students. Check with the Scholarship Desk for verified dates and eligibility rules.",
+    "language": "en"
+  },
+  {
+    "id": "faq-06",
+    "category": "Library",
+    "question": "What are the library timings and rules?",
+    "keywords": ["library", "books", "borrow", "reading", "return", "fine", "card"],
+    "answer": "[SAMPLE DATA] The library usually operates from 8:30 AM to 6:00 PM on working days. Students need a valid college ID card to borrow books. Replace with your college's real library timings.",
+    "language": "en"
+  },
+  {
+    "id": "faq-07",
+    "category": "Exams",
+    "question": "Where can I check exam timetables and results?",
+    "keywords": ["exam", "timetable", "results", "marks", "hall ticket", "schedule", "test"],
+    "answer": "[SAMPLE DATA] Exam timetables, hall tickets, and results are posted on the official Examination Cell portal and department notice boards. Replace with your college's portal name.",
+    "language": "en"
+  },
+  {
+    "id": "faq-08",
+    "category": "Attendance",
+    "question": "What is the minimum attendance required?",
+    "keywords": ["attendance", "percentage", "shortage", "absent", "leave", "minimum"],
+    "answer": "[SAMPLE DATA] Most colleges require at least 75% attendance in each subject to appear for semester exams. Confirm the exact rule in your college handbook.",
+    "language": "en"
+  },
+  {
+    "id": "faq-09",
+    "category": "Hostel & Transport",
+    "question": "Is hostel accommodation available?",
+    "keywords": ["hostel", "room", "stay", "accommodation", "mess", "food", "warden"],
+    "answer": "[SAMPLE DATA] Hostel facilities with mess services are typically available on a first-come, first-served basis. Contact the Hostel Warden's Office for official availability and fees.",
+    "language": "en"
+  },
+  {
+    "id": "faq-10",
+    "category": "Hostel & Transport",
+    "question": "Does the college provide bus or transport facilities?",
+    "keywords": ["bus", "transport", "route", "pass", "commute", "shuttle", "travel"],
+    "answer": "[SAMPLE DATA] College buses usually cover major city routes with morning and evening trips. Ask the Transport Office for the official route map and pass fee.",
+    "language": "en"
+  },
+  {
+    "id": "faq-11",
+    "category": "Placements",
+    "question": "Does the college have a placement cell?",
+    "keywords": ["placement", "job", "career", "internship", "company", "recruiter", "interview"],
+    "answer": "[SAMPLE DATA] The Training and Placement Cell supports students with resume workshops, mock interviews, internships, and campus drives. Add your college's verified placement contact here.",
+    "language": "en"
+  },
+  {
+    "id": "faq-12",
+    "category": "Contact",
+    "question": "How can I contact the college office?",
+    "keywords": ["contact", "phone", "email", "address", "helpdesk", "office", "call"],
+    "answer": "[SAMPLE DATA] Email: info@example-college.edu | Phone: +91-00000-00000 | Office: Admin Block, Ground Floor. Replace with your college's verified contact details.",
+    "language": "en"
+  },
+  {
+    "id": "faq-13",
+    "category": "Language Support",
+    "question": "Do you support Telugu language?",
+    "keywords": ["telugu", "language", "translate", "local", "english"],
+    "answer": "Currently I answer in English. Telugu language support is planned for the next version of Smart Campus AI!",
+    "language": "en"
+  }
+]

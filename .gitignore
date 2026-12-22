@@ -1,0 +1,17 @@
+# Python virtual environment and cache files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local runtime feedback data (may contain student comments)
+feedback.json
+
+# Environment variables / secrets (never push to GitHub)
+.env
+*.key
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db

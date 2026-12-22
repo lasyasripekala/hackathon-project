@@ -1,0 +1,8 @@
+# Core web framework (required)
+Flask>=3.0.0
+
+# Optional AI semantic matching library
+# Verified compatible with Python 3.15 via pip (large download due to PyTorch).
+# Once the model "all-MiniLM-L6-v2" is saved locally, retrieval.py uses AI mode.
+# If unavailable, retrieval.py automatically uses the offline fallback matcher.
+# sentence-transformers>=3.0.0

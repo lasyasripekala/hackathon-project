@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMART CAMPUS AI — College Information Chatbot</title>
+  <!-- Load our design stylesheet from static/style.css -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <main class="chat-app" aria-label="Smart Campus AI Chatbot">
+
+      <!-- Top Header Bar -->
+      <header class="chat-header">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">🎓</div>
+          <div>
+            <h1>SMART CAMPUS AI</h1>
+            <p class="subtitle">Intelligent College Information Chatbot</p>
+          </div>
+        </div>
+
+        <div class="header-badges">
+          <span class="badge badge-lang" title="Telugu language support is planned next">
+            🌐 EN &bull; Telugu Planned
+          </span>
+          <span
+            class="badge {{ 'badge-ai' if engine_mode == 'ai' else 'badge-offline' }}"
+            id="mode-badge"
+            title="{{ engine_status }}"
+          >
+            {{ 'AI Semantic Mode' if engine_mode == 'ai' else 'Offline Fallback Mode' }}
+          </span>
+        </div>
+      </header>
+
+      <!-- Small Notice Banner -->
+      <div class="info-banner">
+        Showing <strong>{{ faq_count }} sample FAQs</strong>. Replace <code>faq.json</code> with verified college details before official launch.
+      </div>
+
+      <!-- Chat Conversation Area -->
+      <section
+        class="chat-messages"
+        id="chat-messages"
+        aria-live="polite"
+        aria-label="Chat messages"
+      >
+        <!-- Welcome Bubble from the Chatbot -->
+        <article class="message bot-message">
+          <div class="avatar bot-avatar" aria-hidden="true">AI</div>
+          <div class="bubble">
+            <p><strong>Welcome to Smart Campus AI! 👋</strong></p>
+            <p>
+              I can help you find quick answers about college timings, admissions,
+              fees, scholarships, the library, exams, attendance, hostel, transport,
+              placements, and office contact details.
+            </p>
+            <p class="hint-text">
+              <em>Currently available in English. Telugu support is coming soon!</em>
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Quick Sample Questions (great for hackathon demos!) -->
+      <section class="quick-questions" aria-label="Suggested questions">
+        <span class="quick-label">Try asking:</span>
+        <div class="chip-list">
+          <button type="button" class="chip" data-question="What are the college working hours?">College timings</button>
+          <button type="button" class="chip" data-question="How can I apply for admission?">Admissions</button>
+          <button type="button" class="chip" data-question="What are the library timings?">Library</button>
+          <button type="button" class="chip" data-question="Are scholarships available?">Scholarships</button>
+          <button type="button" class="chip" data-question="Does the college have placements?">Placements</button>
+          <button type="button" class="chip" data-question="Do you support Telugu?">Telugu support</button>
+        </div>
+      </section>
+
+      <!-- Student Message Input Area -->
+      <form class="chat-input-area" id="chat-form" autocomplete="off">
+        <label for="user-input" class="sr-only">Type your college question</label>
+        <input
+          type="text"
+          id="user-input"
+          name="message"
+          placeholder="Ask anything about campus life..."
+          maxlength="500"
+          required
+        />
+        <button type="submit" id="send-btn">
+          Send
+        </button>
+      </form>
+
+      <!-- Footer -->
+      <footer class="chat-footer">
+        <span>SMART CAMPUS AI &bull; Hackathon Demo</span>
+        <button type="button" class="clear-btn" id="clear-chat-btn">Clear chat</button>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- Load our interactive JavaScript from static/script.js -->
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
